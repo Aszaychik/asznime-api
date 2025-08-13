@@ -1,4 +1,4 @@
-module Aszaychik/asznime-api
+module github.com/Aszaychik/asznime-api
 
 go 1.25.0
 
