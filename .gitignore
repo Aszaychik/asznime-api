@@ -1,0 +1,59 @@
+# Compiled binaries
+/bin/
+/exe/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go workspace files
+*.workspace
+
+# Dependency directories
+/vendor/
+/go/pkg/
+
+# Test and coverage outputs
+*.test
+*.out
+/coverage.txt
+/coverage.html
+/profile.cov
+
+# Go modules files
+/go.sum
+/go.mod.replace
+/go.work.sum
+
+# IDE and editor configs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration files
+.env
+.env.local
+secrets.toml
+
+# Build artifacts
+/dist/
+/release/
+*.tar.gz
+*.zip
+
+# Debug files
+debug
+*.debug
+
+# Log files
+*.log
